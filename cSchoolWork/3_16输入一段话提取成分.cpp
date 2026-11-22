@@ -1,5 +1,5 @@
 #include<iostream>
-#include<cstdio>
+#include <cstdio>
 using namespace std;
 int main()
 {
@@ -8,7 +8,7 @@ int main()
     cout << "输入一段话" << endl;
     while ((ch=getchar())!='\n')
     {
-       if(ch>='a' && ch<='z')
+       if((ch>='a' && ch<='z')||(ch>='A'&&ch<='Z'))
            ++letters;
         else if(ch==' ')
             ++space;
