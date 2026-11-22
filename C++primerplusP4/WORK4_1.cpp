@@ -1,5 +1,5 @@
 #include<iostream>
-#include<cstring>
+#include<string>
 using namespace std;
 struct Person
 {   
@@ -12,9 +12,9 @@ int main()
 {
     Person p;
     cout << "what is your first name?";
-    cin >> p.first_name;
+    getline(cin, p.first_name);
     cout << "What is your last name?";
-    cin >> p.last_name;
+    getline(cin, p.last_name);
     cout << "waht letter grade do you deserve?";
     cin >> p.grade;
     cout << "what is your age?";
