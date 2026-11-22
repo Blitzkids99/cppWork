@@ -1,25 +1,26 @@
 #include<iostream>
+#include<cstring>
 using namespace std;
-struct file
-{
-    char first_name[20];
-    char last_name[20];
+struct Person
+{   
+    string first_name;
+    string last_name;
     char grade;
     int age;
 };
 int main()
 {
-    file first_name, last_name, grade, age;
+    Person p;
     cout << "what is your first name?";
-    cin >> file.first_name;
+    cin >> p.first_name;
     cout << "What is your last name?";
-    cin >> file.last_name;
+    cin >> p.last_name;
     cout << "waht letter grade do you deserve?";
-    cin >> file.grade;
+    cin >> p.grade;
     cout << "what is your age?";
-    cin >> file.age;
-    cout << "Name:" << file.last_name << "," << file.first_name << endl;
-    cout << "Grade:" << char(int((file.grade) + 1)) << endl;
-    cout << "Age:" << file.age;
+    cin >> p.age;
+    cout << "Name:" << p.last_name << "," << p.first_name << endl;
+    cout << "Grade:" << char(int((p.grade) + 1)) << endl;
+    cout << "Age:" << p.age << endl;
     return 0;
 }
