@@ -16,9 +16,10 @@ int main()
             ++number;
         else
         ++other;
-        
     }
-    cout << letters << space << number << other << endl;
-
+    cout << letters<<endl;
+    cout << space << endl;
+    cout << number << endl;
+    cout << other << endl;
     return 0;
 }
