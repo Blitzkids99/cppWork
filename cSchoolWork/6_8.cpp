@@ -9,17 +9,11 @@ int main()
     int aletters=0,Aletters = 0, space = 0, number = 0, other = 0;
     while (*p != '\0')
     {
-        if (*p>='a' && *p<= 'z'){++Aletters;++p;}
-        else if (*p >= 'A' && *p <= 'Z')
-            {++aletters;
-                ++p;}
-            else if (*p == ' ')
-                {
-                    ++space;
-                    ++p;
-                }
+        if (*p>='a' && *p<= 'z'){++aletters;++p;}
+        else if (*p >= 'A' && *p <= 'Z'){++Aletters;++p;}
+        else if (*p == ' '){++space;++p;}
         else if (*p >= '0' && *p <= '9'){++ number;++p;}
-        else ++other;
+        else {++other;++p;}
     }
     cout << aletters << endl;
     cout << Aletters << endl;
