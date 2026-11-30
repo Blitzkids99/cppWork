@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cmath>
 using namespace std;
-void greater_than_zero(double a, double b, double disc)
+void bigger(double a, double b, double disc)
 {
     double x1 = (-b + sqrt(disc)) / (2 * a);
     double x2 = (-b - sqrt(disc)) / (2 * a);
@@ -9,13 +9,13 @@ void greater_than_zero(double a, double b, double disc)
     cout << "x1 = " << x1 << endl;
     cout << "x2 = " << x2 << endl;
 }
-void equal_to_zero(double a, double b)
+void equal(double a, double b)
 {
     double x = -b / (2 * a);
     cout << "有两个相等的实根：" << endl;
     cout << "x1 = x2 = " << x << endl;
 }
-void less_than_zero()
+void ifless()
 {
     cout << "无实根" << endl;
 }
@@ -35,11 +35,11 @@ int main()
         return 0;
     }
     if (disc > 0)
-        greater_than_zero(a, b, disc);
+        bigger(a, b, disc);
     else if (disc == 0)
-        equal_to_zero(a, b);
+        equal(a, b);
     else
-        less_than_zero();
+        ifless();
 
     return 0;
 }
