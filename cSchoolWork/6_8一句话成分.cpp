@@ -2,9 +2,9 @@
 using namespace std;
 int main()
 {
-    char str[100],*p;
-    p = str;
-    cout << "enter a sentance:";
+    char str[100]
+    const char *p = str;
+    cout << "enter a sentence:";
     cin.getline(str,100);
     int aletters=0,Aletters = 0, space = 0, number = 0, other = 0;
     while (*p != '\0')
@@ -15,10 +15,10 @@ int main()
         else if (*p >= '0' && *p <= '9'){++ number;++p;}
         else {++other;++p;}
     }
-    cout << aletters << endl;
-    cout << Aletters << endl;
-    cout << space << endl;
-    cout << number << endl;
-    cout << other << endl;
+    cout << "小写字母: " << aletters << endl;
+    cout << "大写字母: " << Aletters << endl;
+    cout << "空格: " << space << endl;
+    cout << "数字: " << number << endl;
+    cout << "其他: " << other << endl;
     return 0;
 }
