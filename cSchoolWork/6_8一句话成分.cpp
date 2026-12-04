@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    char str[100]
+    char str[100];
     const char *p = str;
     cout << "enter a sentence:";
     cin.getline(str,100);
